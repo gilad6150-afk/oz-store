@@ -1,4 +1,4 @@
-window.PRODUCTS_DATA = [
+window.products = [
   {
     "id": 527,
     "sku": "OZ-527",
@@ -77659,4 +77659,5 @@ window.PRODUCTS_DATA = [
     "regular_price": 250
   }
 ];
-if (typeof module !== "undefined") { module.exports = window.PRODUCTS_DATA; }
+if (typeof window !== 'undefined') { window.PRODUCTS_DATA = window.products; }
+if (typeof module !== 'undefined' && module.exports) { module.exports = window.products; }
